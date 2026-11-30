@@ -1,0 +1,15 @@
+# Rush Hour 6x12 alapértelmezett pálya
+# Formátum:
+# 1. sor: <sorok> <oszlopok>
+# 2. sor: <humanExitRow> <humanExitCol> <aiExitRow> <aiExitCol>
+# További sorok: <CAR|TRUCK> <ID> <HORIZONTAL|VERTICAL> <row> <col> <isTarget>
+6 12
+2 11 3 0
+CAR A HORIZONTAL 2 1 true
+CAR B HORIZONTAL 3 9 true
+TRUCK C VERTICAL 1 4 false
+TRUCK D VERTICAL 2 7 false
+CAR E HORIZONTAL 0 5 false
+CAR F VERTICAL 4 2 false
+TRUCK G HORIZONTAL 5 6 false
+CAR H VERTICAL 0 10 false
